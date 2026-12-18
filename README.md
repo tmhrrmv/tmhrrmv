@@ -201,17 +201,9 @@ An interactive, **fictional** blueprint of Barcelona's network (core, distributi
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=ff0037&height=2" width="100%" alt="" />
 
-## Planos
 
-![Blueprints](https://img.shields.io/badge/BLUEPRINTS-DIAGRAMS%20%26%20TOPOLOGIES-ff0037?style=flat-square&labelColor=05070b)
 
-- Barcelona_Core_Topology
-- MWC_HallLayout
-- ISE_Network_Plan
-- GNS3_Enterprise_Lab
-- VLAN_Map
 
-Browse them in the file explorer on the **[web version](https://tmhrrmv.github.io)**.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=ff0037&height=2" width="100%" alt="" />
 
